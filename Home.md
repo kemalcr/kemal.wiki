@@ -1,1 +1,1 @@
-Welcome to the kemal wiki!
+Welcome to Kemal wiki!

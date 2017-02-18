@@ -1,4 +1,4 @@
 - [RainforestQA](https://www.rainforestqa.com/)
 - [Protel](http://protel.com.tr/)
-- [Bulutfon](https://www.bulutfon.com/]
+- [Bulutfon](https://www.bulutfon.com/)
 - [sidekiq.cr](https://github.com/mperham/sidekiq.cr)

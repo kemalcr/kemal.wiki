@@ -5,5 +5,6 @@
 - [Duo Design](https://www.duodesign.co.uk)
 - [sidekiq.cr](https://github.com/mperham/sidekiq.cr)
 - [Crystal Shards](http://crystalshards.xyz/)
+- [LI-COR Biosciences](https://www.licor.com/)
 
 using Kemal? Please add yourself to the list.

@@ -8,5 +8,6 @@
 - [LI-COR Biosciences](https://www.licor.com/)
 - [Westfield](https://www.westfield.com/)
 - [Nikola Motor Company](https://nikolamotor.com/)
+- [solisoft](http://solisoft.net/)
 
 using Kemal? Please add yourself to the list.

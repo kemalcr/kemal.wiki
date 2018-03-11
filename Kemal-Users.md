@@ -10,5 +10,6 @@
 - [Nikola Motor Company](https://nikolamotor.com/)
 - [solisoft](http://solisoft.net/)
 - [Universalabs](https://universalabs.com/)
+- [Izrite To-Do](https://izrite.com/)
 
 using Kemal? Please add yourself to the list.

@@ -11,5 +11,6 @@
 - [solisoft](http://solisoft.net/)
 - [Universalabs](https://universalabs.com/)
 - [Izrite To-Do](https://izrite.com/)
+- [NeuraLegion](http://neuralegion.com)
 
 using Kemal? Please add yourself to the list.

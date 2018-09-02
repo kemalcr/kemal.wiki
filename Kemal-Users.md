@@ -12,5 +12,6 @@
 - [Universalabs](https://universalabs.com/)
 - [Izrite To-Do](https://izrite.com/)
 - [NeuraLegion](http://neuralegion.com)
+- [Translucent](https://www.translucent.dk)
 
 using Kemal? Please add yourself to the list.

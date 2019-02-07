@@ -12,5 +12,6 @@
 - [Izrite To-Do](https://izrite.com/)
 - [NeuraLegion](http://neuralegion.com)
 - [Translucent](https://www.translucent.dk)
+- [FaaStRuby](https://faastruby.io) - Serverless Software Development Platform for Ruby and Crystal
 
 using Kemal? Please add yourself to the list.

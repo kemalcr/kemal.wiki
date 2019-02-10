@@ -14,4 +14,4 @@
 - [Translucent](https://www.translucent.dk)
 - [FaaStRuby](https://faastruby.io) - Serverless Software Development Platform for Ruby and Crystal
 
-using Kemal? [Please add yourself to the list.](https://github.com/kemalcr/kemal/wiki/_new)
+using Kemal? [Please add yourself to the list.](https://github.com/kemalcr/kemal/wiki/Kemal-Users/_edit)

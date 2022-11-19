@@ -13,5 +13,7 @@
 - [NeuraLegion](http://neuralegion.com)
 - [Translucent](https://www.translucent.dk)
 - [FaaStRuby](https://faastruby.io) - Serverless Software Development Platform for Ruby and Crystal
+- [Pingly](https://pingly.com) - Email and chat for your team
+- [Ark](https://ark.fm) - A new internet company building platforms that power the internet
 
 using Kemal? [Please add yourself to the list.](https://github.com/kemalcr/kemal/wiki/Kemal-Users/_edit)

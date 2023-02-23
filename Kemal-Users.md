@@ -16,5 +16,6 @@
 - [Pingly](https://pingly.com) - Email and chat for your team
 - [Ark](https://ark.fm) - A new internet company building platforms that power the internet
 - [Invidious](https://invidious.io/) - Invidious is an open source alternative front-end to YouTube.
+- [Circuitlab](https://www.circuitlab.com/) - Circuit simulation and schematics.
 
 using Kemal? [Please add yourself to the list.](https://github.com/kemalcr/kemal/wiki/Kemal-Users/_edit)

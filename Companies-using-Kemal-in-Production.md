@@ -10,7 +10,7 @@
 - [solisoft](http://solisoft.net/)
 - [Universalabs](https://universalabs.com/)
 - [Izrite To-Do](https://izrite.com/)
-- [NeuraLegion](http://neuralegion.com)
+- [Bright Security](https://brightsec.com)
 - [Translucent](https://www.translucent.dk)
 - [FaaStRuby](https://faastruby.io) - Serverless Software Development Platform for Ruby and Crystal
 - [Pingly](https://pingly.com) - Email and chat for your team

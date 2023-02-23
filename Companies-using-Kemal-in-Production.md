@@ -18,4 +18,4 @@
 - [Invidious](https://invidious.io/) - Invidious is an open source alternative front-end to YouTube.
 - [Circuitlab](https://www.circuitlab.com/) - Circuit simulation and schematics.
 
-using Kemal? [Please add yourself to the list.](https://github.com/kemalcr/kemal/wiki/Kemal-Users/_edit)
+using Kemal? [Please add your company to the list.](https://github.com/kemalcr/kemal/wiki/Kemal-Users/_edit)

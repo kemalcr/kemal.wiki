@@ -17,5 +17,6 @@
 - [Ark](https://ark.fm) - A new internet company building platforms that power the internet
 - [Invidious](https://invidious.io/) - Invidious is an open source alternative front-end to YouTube.
 - [Circuitlab](https://www.circuitlab.com/) - Circuit simulation and schematics.
+- [Kadalu Technologies](https://kadalu.tech) - Opinionated distributed Storage solution based on GlusterFS
 
 using Kemal? [Please add your company to the list.](https://github.com/kemalcr/kemal/wiki/Kemal-Users/_edit)

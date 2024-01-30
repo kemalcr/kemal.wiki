@@ -9,7 +9,6 @@
 - [Nikola Motor Company](https://nikolamotor.com/)
 - [solisoft](http://solisoft.net/)
 - [Universalabs](https://universalabs.com/)
-- [Izrite To-Do](https://izrite.com/)
 - [Bright Security](https://brightsec.com)
 - [Translucent](https://www.translucent.dk)
 - [FaaStRuby](https://faastruby.io) - Serverless Software Development Platform for Ruby and Crystal

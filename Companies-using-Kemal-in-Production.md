@@ -7,7 +7,7 @@
 - [LI-COR Biosciences](https://www.licor.com/)
 - [Westfield](https://www.westfield.com/)
 - [Nikola Motor Company](https://nikolamotor.com/)
-- [solisoft](http://solisoft.net/)
+- [solisoft](http://solisoft.net/)t
 - [Universalabs](https://universalabs.com/)
 - [Bright Security](https://brightsec.com)
 - [Translucent](https://www.translucent.dk)

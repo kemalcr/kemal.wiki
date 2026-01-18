@@ -19,5 +19,6 @@
 - [Kadalu Technologies](https://kadalu.tech) - Opinionated distributed Storage solution based on GlusterFS
 - [Neroxest](https://neroxest.com) - Next-Gen Experience in Real-time Operations and Xtreme System Technology
 - [Kalvad](https://kalvad.com) - Tech Lab based in Dubai
+- [Five North](https://www.fivenorthdigital.com) - The user layer for Canton
 
 using Kemal? [Please add your company to the list.](https://github.com/kemalcr/kemal/wiki/Kemal-Users/_edit)
